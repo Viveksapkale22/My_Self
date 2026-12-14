@@ -4,12 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Vivek Sapkale | AI/ML Engineer</title>
+<meta name="claude:search" content="Personal portfolio of Vivek Sapkale, an AI/ML and full-stack engineer from Mumbai. The hero has a chatbot that answers questions about him with a typing effect, plus a live status ticker, projects, experience and skills. Dark ink theme with an animated grid background.">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#070b10;--panel:#0c131b;--line:#1b2733;--tx:#e8eef4;--mut:#8493a2;--ac:#2dd4a0;--big1:#f3f6f9;--big2:#9aa3ad;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#0a0c10;--panel:#11141b;--line:#222735;--tx:#eceff5;--mut:#8b93a7;--ac:#ffb454;--big1:#f5f1e8;--big2:#8f8a7d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 :root:not([data-theme="dark"]){}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f5f7f6;--panel:#fff;--line:#d9e1e6;--tx:#0d1a24;--mut:#52616e;--ac:#0a8f68;--big1:#0b1620;--big2:#56636f;color-scheme:light}}
-:root[data-theme="light"]{--bg:#f5f7f6;--panel:#fff;--line:#d9e1e6;--tx:#0d1a24;--mut:#52616e;--ac:#0a8f68;--big1:#0b1620;--big2:#56636f;color-scheme:light}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f3ec;--panel:#fffdf8;--line:#e0d9c8;--tx:#1a1710;--mut:#6b6450;--ac:#c26a00;--big1:#1a1710;--big2:#7a7260;color-scheme:light}}
+:root[data-theme="light"]{--bg:#f6f3ec;--panel:#fffdf8;--line:#e0d9c8;--tx:#1a1710;--mut:#6b6450;--ac:#c26a00;--big1:#1a1710;--big2:#7a7260;color-scheme:light}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;height:auto;scroll-padding-top:90px}
 body{background:var(--bg);color:var(--tx);font:400 15px/1.7 'JetBrains Mono',ui-monospace,Menlo,monospace;overflow-x:hidden}
@@ -120,9 +121,34 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);fon
 @media (max-width:820px){.tabs,.two{grid-template-columns:1fr}.tl{flex-direction:row;overflow-x:auto}.tl button{min-width:210px}.tools .op{display:none}nav{padding-left:14px;padding-right:14px}.frame{padding:18px}}
 @media print{nav,canvas,.cta,.toast,.chips,.search{display:none!important}body{background:#fff;color:#000}.rv{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+
+#bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 50% at 12% 0%,color-mix(in srgb,var(--ac) 16%,transparent),transparent 70%),radial-gradient(50% 40% at 100% 55%,color-mix(in srgb,#5b8cff 11%,transparent),transparent 70%),linear-gradient(var(--line) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/64px 64px;-webkit-mask:linear-gradient(#000 35%,transparent 95%);mask:linear-gradient(#000 35%,transparent 95%);animation:drift 40s linear infinite}
+@keyframes drift{to{background-position:0 0,0 0,0 64px,64px 0}}
+#prog{position:fixed;top:0;left:0;height:2px;width:0;background:var(--ac);z-index:60;box-shadow:0 0 8px var(--ac)}
+.frame{border-radius:16px;background:color-mix(in srgb,var(--panel) 55%,transparent);backdrop-filter:blur(6px)}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;align-items:center;padding:22px 0}
+.mid{text-align:left;padding:0}h1{font-size:clamp(54px,8vw,118px)}
+.lede{margin:20px 0 0}.cta{justify-content:flex-start}
+.stats{gap:26px}.stats b{font-size:28px}
+.strip{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px}
+.tick{font-size:12px;color:var(--mut);transition:opacity .25s;min-height:20px}.tick b{color:var(--ac);font-weight:500;margin-right:8px}
+.term{border:1px solid var(--line);background:var(--panel);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 60px -30px var(--ac)}
+.th{display:flex;gap:7px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line);font-size:11px;color:var(--mut);letter-spacing:.1em}
+.th i{width:9px;height:9px;border-radius:50%;background:var(--line)}.th i:first-child{background:var(--ac)}.th span{margin-left:auto}
+.msgs{height:300px;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px;font-size:13px}
+.m{max-width:94%;white-space:pre-wrap;word-break:break-word}
+.m.u{align-self:flex-end;color:var(--ac)}.m.u::before{content:"> "}
+.m.b.t::after{content:"";display:inline-block;width:7px;height:14px;background:var(--ac);vertical-align:-2px;margin-left:3px;animation:bl 1s steps(2) infinite}
+.dots span{display:inline-block;width:6px;height:6px;margin-right:4px;border-radius:50%;background:var(--ac);animation:dp 1s infinite}.dots span:nth-child(2){animation-delay:.15s}.dots span:nth-child(3){animation-delay:.3s}
+@keyframes dp{50%{transform:translateY(-4px);opacity:.4}}
+.sug{display:flex;gap:6px;flex-wrap:wrap;padding:0 18px 12px}
+.sug button{border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:11.5px;color:var(--mut)}.sug button:hover{border-color:var(--ac);color:var(--ac)}
+.inp{display:flex;border-top:1px solid var(--line)}.inp input{flex:1;min-width:0;background:none;border:0;color:var(--tx);font:inherit;padding:13px 18px;outline:0}.inp button{padding:0 18px;color:var(--ac);border-left:1px solid var(--line)}
+@media (max-width:820px){.split{grid-template-columns:1fr}.msgs{height:260px}}
 </style>
 </head>
 <body>
+<div id="bg"></div><div id="prog"></div>
 <nav>
   <a href="#intro" class="logo" aria-label="Home">vs</a>
   <div class="pill" id="pill">
@@ -134,18 +160,21 @@ footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);fon
 <header class="hero" id="intro">
   <div class="frame" id="frame">
     <canvas id="net" aria-hidden="true"></canvas>
-    <div class="row"><span><i class="dot"></i>Building AI systems that ship</span><span>ML / RAG / FLASK / REACT</span></div>
-    <div class="mid">
-      <div class="role"><span id="typed"></span><i></i></div>
-      <h1><span class="a" id="n1">Vivek</span><span class="b" id="n2">Sapkale</span></h1>
-      <p class="lede">CS (AI &amp; ML) engineering student from Virar, Mumbai. I build full-stack apps and AI products, from CCTV surveillance with face detection to RAG-powered petition generators.</p>
-      <div class="cta"><a class="btn p" href="#projects">See projects</a><a class="btn" href="#contact">Get in touch</a><button class="btn" onclick="window.print()">Save resume as PDF</button></div>
+    <div class="row"><span><i class="dot"></i>agent online · answers from my real data</span><span>Virar East, Mumbai</span></div>
+    <div class="split">
+      <div class="mid">
+        <div class="role"><span id="typed"></span><i></i></div>
+        <h1><span class="a" id="n1">Vivek</span><span class="b" id="n2">Sapkale</span></h1>
+        <p class="lede">I build AI products that ship, from CCTV face detection to a RAG petition generator. Don't scroll to find out more. Just ask my agent.</p>
+        <div class="cta"><a class="btn p" href="#projects">See projects</a><a class="btn" href="#contact">Get in touch</a><button class="btn" onclick="window.print()">Resume PDF</button></div>
+      </div>
+      <div class="term"><div class="th"><i></i><i></i><i></i><span>vivek-agent</span></div>
+        <div class="msgs" id="msgs" aria-live="polite"></div><div class="sug" id="sug"></div>
+        <div class="inp"><input id="qi" placeholder="Ask about Vivek…" aria-label="Ask a question" autocomplete="off"><button id="qb">Send ↵</button></div></div>
     </div>
-    <div class="stats">
-      <div><b data-n="9.0" data-d="1">0</b><small>CGPA</small></div>
-      <div><b data-n="7">0</b><small>Projects</small></div>
-      <div><b data-n="2">0</b><small>Internships</small></div>
-      <div><b data-n="20">0</b><small>Skills</small></div>
+    <div class="strip">
+      <div class="stats"><div><b data-n="9.0" data-d="1">0</b><small>CGPA</small></div><div><b data-n="7">0</b><small>Projects</small></div><div><b data-n="2">0</b><small>Internships</small></div><div><b data-n="20">0</b><small>Skills</small></div></div>
+      <div class="tick" id="tick" aria-live="off"></div>
     </div>
   </div>
 </header>
@@ -242,7 +271,7 @@ const toast=$("#toast");let tt;function say(m){toast.textContent=m;toast.classLi
 contacts.forEach(([k,v])=>{const b=document.createElement("button");b.className="cp";b.innerHTML="<div><small></small><span class='v'></span></div><em>Copy</em>";b.querySelector("small").textContent=k;b.querySelector(".v").textContent=v;
  b.onclick=async()=>{try{await navigator.clipboard.writeText(v);say("Copied "+k)}catch(e){say("Select and copy: "+v)}};$("#ct").appendChild(b)});
 /* typing */
-const roles=["AI/ML DEVELOPER & CURIOUS HUMAN","FULL-STACK BUILDER","RAG & LLM BACKEND ENGINEER","GAMER, COOK, LIFELONG LEARNER"];let ri=0,ci=0,del=false;
+const roles=["AI/ML ENGINEER","FORWARD-DEPLOYED MINDSET","RAG & LLM BACKEND","FULL-STACK BUILDER"];let ri=0,ci=0,del=false;
 function type(){const t=roles[ri],el=$("#typed");el.textContent=t.slice(0,ci);if(!del&&ci<t.length){ci++;setTimeout(type,70)}else if(!del){del=true;setTimeout(type,1400)}else if(ci>0){ci--;setTimeout(type,30)}else{del=false;ri=(ri+1)%roles.length;setTimeout(type,300)}}
 type();
 /* counters */
@@ -270,6 +299,45 @@ function frame(){cx.clearRect(0,0,W,H);const col=getComputedStyle(document.docum
   cx.globalAlpha=.55;cx.fillStyle=col;cx.beginPath();cx.arc(a.x,a.y,a.r,0,7);cx.fill()}
  cx.globalAlpha=1;if(!reduce)requestAnimationFrame(frame)}
 frame();
+
+addEventListener("scroll",()=>{$("#prog").style.width=(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+"%"},{passive:true});
+/* agent */
+const fast=matchMedia("(prefers-reduced-motion:reduce)").matches,sleep=t=>new Promise(r=>setTimeout(r,fast?0:t));
+const C=n=>contacts.find(c=>c[0]===n)[1],lst=a=>a.map(x=>"• "+x).join("\n");
+const intents=[
+ [/fde|forward|deploy|embed|customer|client/,()=>"Forward-deployed work means sitting close to a real problem, shipping fast and iterating with the people who use it. My closest proof: at Branding Catalysts I built a RAG petition generator on GPU and shipped React + Node apps with CI/CD. I want to be embedded with users, building AI that works in the real world."],
+ [/rag|llm|petition/,()=>jobs[0].p[1]+". Role: "+jobs[0].r+" ("+jobs[0].y+")."],
+ [/skill|stack|tech|know|language|tool/,()=>Object.entries(skills).map(([g,a])=>g+": "+a.join(", ")).join("\n")],
+ [/intern|experience|work|job|branding|ybi/,()=>jobs.slice(0,2).map(j=>j.k+" ("+j.y+"), "+j.r+"\n"+lst(j.p)).join("\n\n")],
+ [/educ|college|cgpa|degree|study|school|viva/,()=>"B.E. CS (AI & ML) at Viva Institute of Technology, CGPA 9.0, 2022-2026. HSC 86%, SSC 77%."],
+ [/award|prize|achiev|hackathon|sih/,()=>lst(jobs[2].p)],
+ [/contact|email|mail|reach|linkedin|github|phone|hire|available|opportun/,()=>"I'm open to opportunities.\nEmail: "+C("Email (personal)")+"\nLinkedIn: "+C("LinkedIn")+"\nGitHub: "+C("GitHub")],
+ [/hobb|game|gaming|cook|fun|free time/,()=>"Outside code: gaming, cooking and exploring creative ideas. The Version Store project is where gaming met web dev."],
+ [/project|built|build|show/,()=>"Projects:\n"+lst(projects.map(p=>p.t+" ["+p.c+"]"))+"\nAsk about one by name."],
+ [/^(hi|hello|hey|yo)\b|who|about|yourself|intro/,()=>"I'm Vivek Sapkale, a CS (AI & ML) engineer from Virar, Mumbai. I build full-stack apps and AI products. Ask me about projects, skills, experience or how I'd work as a forward-deployed engineer."]
+];
+const sw=new Set(["system","website","application","projects","online","guide","store"]);
+function reply(q){q=q.toLowerCase();
+ for(const[r,f]of intents.slice(0,8))if(r.test(q))return f();
+ for(const p of projects){const w=p.t.toLowerCase().split(/[^a-z]+/).filter(x=>x.length>3&&!sw.has(x));if(w.some(x=>q.includes(x)))return p.t+" ["+p.c+"]\n"+p.d+"\nStack: "+p.s.join(", ")+(p.l[0]?"\nLink: "+p.l[0][1]:"")}
+ for(const[r,f]of intents.slice(8))if(r.test(q))return f();
+ return "I only talk about Vivek. Try: projects, skills, experience, education, FDE or contact."}
+const msgs=$("#msgs");let busy=false,touched=false;
+function add(c){const d=document.createElement("div");d.className="m "+c;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d}
+async function ask(q){if(busy||!q.trim())return;busy=true;add("u").textContent=q;
+ const b=add("b");b.innerHTML="<span class='dots'><span></span><span></span><span></span></span>";await sleep(600);
+ const a=reply(q);b.textContent="";b.classList.add("t");
+ for(let i=0;i<a.length;i++){b.textContent+=a[i];if(i%3==0){msgs.scrollTop=msgs.scrollHeight;await sleep(14)}}
+ b.classList.remove("t");msgs.scrollTop=msgs.scrollHeight;busy=false}
+["Who is Vivek?","What's his FDE edge?","Projects","Skills","Contact"].forEach(q=>{const b=document.createElement("button");b.textContent=q;b.onclick=()=>{touched=true;ask(q)};$("#sug").appendChild(b)});
+$("#qb").onclick=()=>{touched=true;const v=$("#qi").value;$("#qi").value="";ask(v)};
+$("#qi").onkeydown=e=>{if(e.key==="Enter")$("#qb").click()};
+setTimeout(()=>{if(!touched)ask("Who is Vivek?")},900);
+/* status ticker (simulated) */
+const ev=[["deploy","rag-petition worker healthy"],["ci/cd","kaafi_jewellery build passed"],["ingest","embedding 128 docs into the index"],["monitor","cctv-model latency 41ms"],["test","temple-app 24/24 checks green"],["train","regression model v3 improved"]];
+let ei=0;const tk=$("#tick");
+function tick(){const[t,m]=ev[ei++%ev.length];tk.style.opacity=0;setTimeout(()=>{tk.innerHTML="<b></b><span></span>";tk.firstChild.textContent=new Date().toTimeString().slice(0,8)+" "+t;tk.lastChild.textContent=m;tk.style.opacity=1},fast?0:250)}
+tick();setInterval(tick,2800);
 </script>
 </body>
 </html>
